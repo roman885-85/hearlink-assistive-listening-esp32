@@ -14,7 +14,7 @@ add_subdirectory(lib/pico_spdif_rx)
 # USB (з 22.10): порт і звукова карта (src/usb_audio.c, src/tusb_config.h) — описувачі свої, а запуск TinyUSB і фонова
 # задача USB — від SDK, як і раніше; інтерфейс перезапуску (picotool) — драйвер SDK pico_usb_reset.
 # PICO_USB_RESET_BOOTSEL_INTERFACE_DISABLE_MASK=1: «picotool load -f» переводить Pico в режим запису БЕЗ диска
-# RPI-RP2 — на цьому Mac (macOS 15, FSKit msdos) монтування того диска вішало систему («Bad volume», завис Dock).
+# RPI-RP2 — у macOS 15 (FSKit msdos) монтування того диска вішало систему («Bad volume», завис Dock).
 # Ядру 1 — стек 4 КБ (переривання прийому AES ідуть на його стеку).
 set(BRIDGE_SRC src/main.c src/asrc.c src/usb_audio.c)
 function(bridge_setup t)

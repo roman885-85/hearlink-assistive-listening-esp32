@@ -284,7 +284,7 @@ output). The display type is set by a jumper: pin 21 to GND — colour, open —
 - **Measurements (884A94, 15.10.2026).** Main screen: 62–63 frames/s, 3.6–4.9 ms per frame (spectrum 0.35–0.40, drawing
   0.4–0.6, sending 1.2–3.2), 750–900 pixels per frame out of 54,400. Before 3.06 the frame was drawn in 17 strips of 10
   rows — 17 passes over the scene: 6–35 frames/s; 3.06 (frame in PSRAM) — 32–51; 3.07 (key) — 61–63, 5–9 ms per frame.
-- **Simulator** `tools/simrxc/run.sh`: the same code on a Mac — an animation, a sheet of key frames, a check "the
+- **Simulator** `tools/simrxc/run.sh`: the same code on a computer — an animation, a sheet of key frames, a check "the
   incrementally drawn screen = the frame drawn in full" (`-DAN_NO_JITTER` — without the ±1 pixel bar tolerance;
   `SIM_DIFF=1` — which pixels differ), a check of transitions against a reference, `SIM_EN=1` — English labels.
 
