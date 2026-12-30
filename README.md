@@ -1,5 +1,7 @@
 # HearLink — a digital wireless listening kit for hard-of-hearing people
 
+[☕ Buy the author a coffee](https://ko-fi.com/romanbarakov)
+
 **English** · [Українська](README.uk.md)
 
 > **4.00 “Next Edition”** — a kit with a **bridge** (Raspberry Pi Pico) between the mixer and the transmitter: a
